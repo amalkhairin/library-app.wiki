@@ -5,13 +5,13 @@
 * ### User Login/Sign up
 * ### Books Booking
   This is a basic feature to do CRUD with booking books in your library. Let's start by creating a booking.
-  > Create
+  > ### Create
   
-  Url for create: domain_name/peminjaman_bukus with POST method
+  Url for create: { domain_name }/peminjaman_bukus with POST method
   
   For example:
 
-      > POST  http://127.0.0.1:3000/peminjaman_bukus
+      POST  http://127.0.0.1:3000/peminjaman_bukus
 
   You can send data by JSON format, and here's the required information:
   
@@ -44,12 +44,43 @@
         "user":"eko"
 
       }
-
-  To get list of booking information use GET method with same url
+  > ### Read
+  To get all the list of booking information use GET method with same url
   
-  > GET  http://127.0.0.1:3000/peminjaman_bukus  
+      GET  { domain_name }/peminjaman_bukus  
  
+  ![image](https://user-images.githubusercontent.com/71450148/173860649-bbdd0b93-1428-4bab-9797-6682370993ad.png)
 
+  To get specific book
+
+      GET { domain name }/peminjaman_bukus/{ book id }
+  
+  ![image](https://user-images.githubusercontent.com/71450148/173864138-1fa20701-9ee6-412f-95a1-d24194f66663.png)
+
+  > ### Update
+
+  To update the info, it's easy as create. We just need to pass the requirements information but with additional id from book, so you may need to see first.
+
+      > PUT or PATCH { domain_name }/peminjaman_bukus/{book id} 
+
+
+  ![image](https://user-images.githubusercontent.com/71450148/173861845-5833be61-8528-43a3-acfc-461ef50b9515.png)
+
+
+  ![image](https://user-images.githubusercontent.com/71450148/173861968-5876f60b-caf4-4839-8658-4c6b6c3a3323.png)
+
+  > ### Delete
+
+  The last thing, of course delete feature. What's an API without this feature? 😁
+
+      > DELETE { domain_name }/peminjaman_bukus/{book id}
+ 
+  ![image](https://user-images.githubusercontent.com/71450148/173863666-ce2eefff-7bd6-48f4-87c2-655aa73223cc.png)
+
+  ![image](https://user-images.githubusercontent.com/71450148/173864332-3fd12b3d-8204-4e41-aefb-baba35853e38.png)
+
+
+  
 
 
 
