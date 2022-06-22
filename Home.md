@@ -83,6 +83,41 @@
   
 
 
+* ### Book Categories CRUD
+  
+  To Create Book Categories 
+      
+      > POST { domain_name }/categories 
+    
+  ![image](https://user-images.githubusercontent.com/71450148/175038460-488b1681-9e50-4474-bff5-ceb65e467e56.png)
+
+  To Get all Book Categories
+
+      > GET { domain_name }/categories
+
+  ![image](https://user-images.githubusercontent.com/71450148/175040275-06a7605b-ce68-47fe-8e98-07ecac8844dc.png)
+
+  To Get specific categories
+
+      > Get { domain_name }/categories/{id_categories}
+
+  ![image](https://user-images.githubusercontent.com/71450148/175040393-870422ce-927e-443b-9054-a30bb5ad55f0.png)
+
+  To Update specific categories
+      
+      > PUT/PATCH { domain_name }/categories/{id_categories}
+
+  ![image](https://user-images.githubusercontent.com/71450148/175041324-ff087e81-84c9-4417-b011-f25e8a409470.png)
+
+  To Delete specific categories
+ 
+      > DELETE { domain_name }/categories/{id_categories}
+
+  ![image](https://user-images.githubusercontent.com/71450148/175040794-9ed28824-9850-4324-b300-c9e7c8f8f896.png)
+
+  ![image](https://user-images.githubusercontent.com/71450148/175040817-93586104-b68c-4405-bb96-0c4d5ad68302.png)
+
+
 
 * ### See The Review of Books
 * ### Search Book Category 
