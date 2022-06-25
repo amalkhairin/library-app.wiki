@@ -1,8 +1,16 @@
 # Documentation Libary APP
-
+  
+ This API is build by Ruby on Rails framework. We created a backend API to help people like you who want to create a library App.
+  
+  
 > ## Feature:
 * ### Users Management
+  
+  Before using this API, we need a superuser account or known as admin. We've prepared an admin account. You can find it on db/seed.rb. You can change the admin user whatever you want. You can also create another admin account by JSON. It's up to you. For your information,key point setting-up admin is on "role_id". "1" means for admin and "2" means for user. For more information, you can see schema on "db/schema.rb" to see users model schema.
+
 * ### User Login/Sign up
+
+  Let's begin with creating user accounts. By default, creating user in our API will set as user not an Admin. We don't provide any method to create
 * ### Books Booking
   This is a basic feature to do CRUD with booking books in your library. Let's start by creating a booking.
   
