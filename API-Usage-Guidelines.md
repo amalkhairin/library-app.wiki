@@ -24,4 +24,16 @@ Since our API for creating need parameters, there for to sending the data we nee
    <img src="https://user-images.githubusercontent.com/71450148/176944184-ed09de0e-a799-4f74-8a92-0d2292d61367.png" width=800>
 </p>
 
+## User Management 
+
+Now, we have user accounts in database. Whether admin or visitor. Sometimes we need to modify our account information or even delete account. User management has basic features like CRUD (Create Read Update Delete). We’ve been creating an account, so we skip those part. 
+
+> ### Read
+
+Let’s gather all user from database. As usual, [login](https://github.com/amalkhairin/library-app/wiki/API-Usage-Guidelines/_edit#login) to your account whether it’s admin or user. After getting JWT token, don’t forget to add it to bearer.
+
+
+
+
+
 
