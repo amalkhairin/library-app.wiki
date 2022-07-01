@@ -29,7 +29,7 @@
 
 > Setup database
 
-  In this section, you’re will set up database data by default data via “db/seed.rb”.  First, type “rails db:migrate” then type “rails db:seed” on your terminal and wait until done. 
+  In this section, you’re will set up database data by default data via `db/seed.rb`.  First, type `rails db:migrate` then type `rails db:seed` on your terminal and wait until done. 
 
   Open seed.rb in db directory. You will see some example data as data starter. You can modify as you need. 
 
