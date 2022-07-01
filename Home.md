@@ -51,6 +51,13 @@
 
   Type `rails db:seed` again to run this seed. That’s it. You’re done setting up starter data. Next step is let’s run this app by typing `rails s`. 
 
-  <p align="center"
+  <p align="center">
       <img src="https://user-images.githubusercontent.com/71450148/176941844-dad4d9b0-3067-47f0-950e-f2a03ef052e6.png" width=800>
   </p>
+
+  If in your terminal showing like picture above, try copy the URL and paste to your browser. If it’s showing like picture below, then you good to go.
+
+  <p align="center">
+      <img src="https://user-images.githubusercontent.com/71450148/176942250-f4757253-0980-46d2-8f5e-5bd097651018.png" width=800>
+  </p>
+
