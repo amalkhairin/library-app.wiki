@@ -32,7 +32,18 @@ Now, we have user accounts in database. Whether admin or visitor. Sometimes we n
 
 Let’s gather all user from database. As usual, [login](https://github.com/amalkhairin/library-app/wiki/API-Usage-Guidelines/_edit#login) to your account whether it’s admin or user. After getting JWT token, don’t forget to add it to bearer.
 
+* URL: [host domain]/users
+* Method: GET
 
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/176947593-da08bfc1-7fce-421c-b28b-64827fa67432.png" width=800>
+</p>
+
+Let’s send it. And as you can see screenshot above, we got several accounts with id. From here, we’ve been successful to gather all user accounts. But what if you want to find a specific account? Of course, you can find it by adding `/<specific id>` at the end of URL.
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/176947774-bbd5a625-65f4-44f4-a84a-a2beaf8f7dcd.png" width=800>
+</p>
 
 
 
