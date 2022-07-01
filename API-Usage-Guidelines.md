@@ -1,0 +1,27 @@
+## Login
+
+Now let’s start to login using starter account we have made in seed.rb. Use your API testing like Postman or anything else that you prefer. In this section I’m going to use Thunderclient, this tool is extension from Visual Studio Code. But it’s not different from other API testing tools. 
+
+  * URL: [host domain]/login 
+  * Method: POST
+
+Input your email and password as authentication to get JWT token like picture below. After that copy the token and paste on your bearer Token. 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/71450148/176943700-559baea3-8444-4e0d-a599-0d2dd21cd731.png" width=800>
+</p>
+
+## Sign up 
+
+Now let’s create an account. Here’s URL and method.
+
+* URL: [host domain]/users/
+* Method: POST
+
+Since our API for creating need parameters, there for to sending the data we need to transform the data into JSON, here’s example. By default if we don’t add role_id in JSON, it automatically set as  visitor or user. If you want added admin account, you can add `role_id = 1` in JSON.
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/176944184-ed09de0e-a799-4f74-8a92-0d2292d61367.png" width=800>
+</p>
+
+
