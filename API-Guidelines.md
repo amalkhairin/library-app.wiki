@@ -49,4 +49,21 @@ You might think, what if we want to find specific account but we don’t know th
 
 > ### Update
 
+In this section, let’s add some information and modify email in user account. To modify accounts, this system only allows you and admin to modify your own account. Otherwise, you will get notice response that you only can modify your own account.
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/176953420-f8b3a5bc-6f32-4128-99c6-f67b2a74e176.png" width=800>
+</p>
+
+* URL: [host domain]/users/[specific_id]
+* Method: PUT/PATCH
+
+As you can see, we’ll make changes on email address and fill some information. On the left side, there’s JSON format for data we will be send. Like I said before, user needs parameters user, that’s why we use JSON and not form. 
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/176953968-f7ec38e0-d0f6-4dcf-9b88-ba76f42ae480.png" width=800>
+</p>
+
+
+
 
