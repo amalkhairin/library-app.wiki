@@ -1,6 +1,4 @@
-# Documentation Libary APP
-  
- This API is built by Ruby on Rails framework. We created a backend API to help people like you who want to create a library App.
+This API is built by Ruby on Rails framework. We created a backend API to help people like you who want to create a library App.
   
 ## Before Start
 
