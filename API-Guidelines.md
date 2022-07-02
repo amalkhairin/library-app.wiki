@@ -28,7 +28,7 @@ Since our API for creating need parameters, there for to sending the data we nee
 
 Now, we have user accounts in the database. Whether admin or visitor. Sometimes we need to modify our account information or even delete our account. User management has basic features like CRUD (Create Read Update Delete). We’ve been creating an account, so we skipped those parts. 
 
-> ### Read
+> Read
 
 Let’s gather all the users from the database. As usual, [login](https://github.com/amalkhairin/library-app/wiki/API-Usage-Guidelines/_edit#login) to your account whether it’s admin or user. After getting JWT token, don’t forget to add it to bearer.
 
@@ -47,7 +47,7 @@ Let’s send it. And as you can see screenshot above, we got several accounts wi
 
 You might think, what if we want to find a specific account but we don’t know their Id? It can be stressful.  Sadly, for now, we still don’t have time to make that feature reminds the deadline is short and our team members have busy time with their college etc.
 
-> ### Update
+> Update
 
 In this section, let’s add some information and modify email in user account. To modify accounts, this system only allows you and admin to modify your own account. Otherwise, you will get notice response that you only can modify your own account.
 
