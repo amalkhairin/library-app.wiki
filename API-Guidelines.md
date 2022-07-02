@@ -77,9 +77,27 @@ Here is an example, we have user with id is 3. We will delete it by sending requ
 </p>
 
 <p align="center">
-   <img src="https://user-images.githubusercontent.com/71450148/176979522-48c01d54-cd02-4fd0-8817-42c895610649.png" width=800>
+   <img src="https://user-images.githubusercontent.com/71450148/176979522-48c01d54-cd02-4fd0-8817-42c895610649.png" width=800><br>
+   <b>Response if you try delete someone account</b>
 </p>
-<p align = "center"><b>Response if you try delete someone account</b></p>
+
+
+## Book Category 
+
+Now after we create accounts, we now able play with API. First, let’s begin with book category. You might wonder why book category first? It’s because, we separated categories from books table. That’s why we need create categories first.
+
+> Create
+
+To create categories, there’s simple way. Here’s requirement:
+* URL: [host domain]/categories
+* Method: POST
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/177000413-fcec950d-b920-4f46-aab5-c54cd998a3ba.png" width=800><br>
+   <b>Create Category</b>
+</p>
+
+
 
 
 
