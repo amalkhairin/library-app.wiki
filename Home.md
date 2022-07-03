@@ -14,7 +14,7 @@ This API is built by Ruby on Rails framework. We created a backend API to help p
 
    Before using our API, there are some important things you should know. Our API is built based on Ruby language. We’re using framework Rails to create this API. So, before using this API, make sure in your computer installed Ruby first and then install Ruby framework Rails. 
 
-   > Requirements:
+   > <b>Requirements:</b>
 
    •	[Download Ruby](https://www.ruby-lang.org/en/) => choose version 3.X.X-X since we’re using ruby version 3 
    
@@ -26,7 +26,7 @@ This API is built by Ruby on Rails framework. We created a backend API to help p
 
 ## Setup API
 
-> Install Gem
+> <b>Install Gem</b>
 
   Open your editor and open the project. After that, go to Gemfile. In here, there are [gems](https://guides.rubygems.org/what-is-a-gem/) that we need in this API. Open your terminal/CMD and go to the project directory. Type `bundle install` on your terminal/CMD. Before type the command, for Windows environment, delete `platforms: %i[ mingw mswin x64_mingw jruby ]` on `gem tzinfo-data` line,  since Windows doesn’t include zoneinfo files. Wait until all gem installed. After this, you should be fine and can continue to the next step.
 
@@ -36,7 +36,7 @@ This API is built by Ruby on Rails framework. We created a backend API to help p
   </p>
 
 
-> Setup database
+> <b>Setup database</b>
 
   In this section, you’re will set up database data by default data via `db/seed.rb`.  First, type `rails db:migrate` then type `rails db:seed` on your terminal and wait until done. 
 
