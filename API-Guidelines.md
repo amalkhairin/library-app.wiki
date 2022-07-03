@@ -97,6 +97,58 @@ To create categories, there’s simple way. Here’s requirement:
    <b>Create Category</b>
 </p>
 
+> Read
+
+Same things as create, to get all categories, use same URL but with get methods. And for specific categories, add categories id at the end of URL.
+* Get all URL: [host domain]/categories
+* Get specific URL: [domain name]/categories/[category_id]
+* Method: GET
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/177023076-30fa0dea-b605-495a-a6f9-1205aad3f803.png" width=800><br>
+   <b>Get all categories</b>
+</p>
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/177023095-c1f9fc56-9665-4cdd-bc62-54e7e74e22bf.png" width=800><br>
+   <b>Get specific category</b>
+</p>
+
+> Update
+
+Next is modify the categories. We just need change the method to PUT or PATCH to update the data.
+
+* Get specific URL: [domain name]/categories/[category_id]
+* Method: PUT or PATCH
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/177023142-61036c84-83ad-4da8-8f5f-5914612925e5.png" width=800><br>
+   <b>Update specific category</b>
+</p>
+
+> Delete
+
+To delete category, you can use same URL like update and get specific category.
+* Delete specific URL: [domain name]/categories/[category_id]
+* Method: DELETE 
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/177023182-27dae96c-f0aa-4186-8371-d7b5560cb038.png" width=800><br>
+   <b>Delete category “sosial” with id = 7</b>
+</p>
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/177023203-eda6ce72-fc09-40ee-b4fd-150edc096b06.png" width=800><br>
+   <b>Delete successfully</b>
+</p>
+
+<p align="center"><b>Note: Only Admin can do CRUD operations on categories, meanwhile user/visitor only can read.</b></p>
+
+
+
+
+
+
 
 
 
