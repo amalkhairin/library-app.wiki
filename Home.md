@@ -1,6 +1,14 @@
 # Getting Started
 
 This API is built by Ruby on Rails framework. We created a backend API to help people like you who want to create a library App.
+
+## ERD Database 
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/177024384-cae60714-297b-4953-8668-76fd355a474d.jpg" width=900><br>
+   <b>ERD Database</b>
+</p> 
+
   
 ## Before Start
 
