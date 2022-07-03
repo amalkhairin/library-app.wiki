@@ -259,11 +259,48 @@ After we borrow the book and return. Don’t forget to give review. It’s impor
 
 > Create
 
+Let’s add review in our borrowed book
+
+* URL: [domain name]/buku/[buku_id]/reviews
+* Method: POST
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/177036021-97ceb53f-4b6e-4d08-9be8-18873e57dc06.png" width=800><br>
+   <b>Adding review</b>
+</p>
+
 > Read
+
+Let’s see if our review has been added.
+* URL: [domain name]/buku/[buku_id]/reviews
+* Method: GET
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/177036049-1991f781-deae-47c1-a341-9cd2e901e3aa.png" width=800><br>
+   <b>Read review</b>
+</p>
 
 > Update
 
+Let’s update our review based on our lasted review.
+* URL: [domain name]/buku/[buku_id]/reviews/edit/[review_id]
+* Method: PATCH
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/177036095-5d518c50-0d87-4aa3-b573-b5c95a04ceb6.png" width=800><br>
+   <b>Update review</b>
+</p>
+
 > Delete
+
+Let’s try to delete our lasted review.
+* URL: [domain name]/buku/[buku_id]/reviews/delete/[review_id]
+* Method: DELETE 
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/71450148/177036124-d59138a0-52cb-4008-bca2-704935671243.png" width=800><br>
+   <b>Delete review</b>
+</p>
 
 ## Announcement Categories
 
