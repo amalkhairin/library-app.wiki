@@ -2,6 +2,10 @@
 
 This API is built by Ruby on Rails framework. We created a backend API to help people like you who want to create a library App.
 
+## Postman Link
+
+For postman link, click [here](https://bit.ly/postman-BE-ED6) 
+
 ## ERD Database 
 
 <p align="center">
