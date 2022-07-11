@@ -1,6 +1,6 @@
 # Getting Started
 
-This API is built by Ruby on Rails framework. We created a backend API to help people like you who want to create a library App.
+This API is built by Ruby on Rails framework. We created a backend API to help people like you, who want to create a library App. We help you by backend side and you can focus on your frontend.
 
 ## Postman Link
 
