@@ -219,7 +219,7 @@ After adding several books, let’s borrow some book to read. In this API, we de
 Here is example for borrowing book. In generic, you can directly borrow book by sending in URL format below. But if you want in specific time, you must send the time when you borrow and return in JSON.
 
 * URL: [domain name]/buku/[book_id]/peminjaman_buku
-* Method: PUT
+* Method: POST
 
 <p align="center">
    <img src="https://user-images.githubusercontent.com/71450148/177023616-f150a6b3-b64d-4891-9eed-a3c96e03dc74.png" width=800><br>
