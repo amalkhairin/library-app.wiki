@@ -20,7 +20,7 @@ For postman link, click [here](https://bit.ly/postman-BE-ED6)
 
    > <b>Requirements:</b>
 
-   •	[Download Ruby](https://www.ruby-lang.org/en/) => choose version 3.X.X-X since we’re using ruby version 3 
+   •	[Download Ruby](https://www.ruby-lang.org/en/) => choose version 3.X and above, since we’re using ruby version 3 
    
    •	[Install Rails framework](https://guides.rubyonrails.org/getting_started.html#creating-a-new-rails-project-installing-rails) 
    
